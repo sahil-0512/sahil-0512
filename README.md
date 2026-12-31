@@ -6,16 +6,134 @@
 
 </div>
 
+---
+
 ## 👨‍💻 About Me
 
 Hi, I'm **Sahil Raj**, an enthusiastic MCA first-year student at **ABES Engineering College, Ghaziabad**.
 
-I'm passionate about technology, web development, and cloud computing.
+I'm passionate about web development and enjoy creating modern, responsive, and user-friendly websites.
 
 - 🎓 MCA First Year Student
 - 🏫 ABES Engineering College, Ghaziabad
-- ☁️ Aspiring Cloud Engineer
-- 💻 Interested in Web Development
-- 🌱 Continuously learning new technologies
-- 🚀 Exploring Cloud Computing and modern technologies
+- 💻 Aspiring Frontend Developer
+- 🌱 Currently learning and improving my coding skills
+- 🎨 Interested in modern web design
+- 🚀 Building creative web development projects
 - 🤝 Open to collaboration and learning opportunities
+
+---
+
+## 🛠️ My Technical Skills
+
+<div align="center">
+
+### 🌐 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
+
+### 🔧 Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+</div>
+
+---
+
+## 🚀 My Interests
+
+- 🌐 Frontend Web Development
+- 🎨 Responsive Web Design
+- ⚡ JavaScript Development
+- 💻 Website Development
+- 📱 Mobile-Friendly Websites
+- 🧠 Problem Solving
+- 📚 Learning New Technologies
+
+---
+
+## 💼 My Projects
+
+<div align="center">
+
+| Projects | Technologies |
+|---|---|
+| 🌐 Personal Portfolio Website | HTML, CSS, JavaScript |
+| 🎨 Responsive Web Pages | HTML, CSS |
+| ⚡ Interactive Web Projects | JavaScript |
+
+</div>
+
+**More projects coming soon! 🚀**
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 💬 Developer Quote
+
+<div align="center">
+
+"Great things are done by a series of small things brought together."
+
+**Learn. Build. Improve. Repeat. 💙**
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for Visiting My Profile!
+
+If you like my work, don't forget to ⭐ my repositories.
+
+**Happy Coding! 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=120&section=footer" width="100%"/>
+
+</div>
